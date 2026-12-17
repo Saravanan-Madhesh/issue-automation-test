@@ -1,3 +1,5 @@
+const members = ["Alice", "Bob"];
+
 function greetEmployee(name, role) {
   if (role) {
     return `Welcome, ${name} (${role})!`;
@@ -5,4 +7,4 @@ function greetEmployee(name, role) {
   return `Welcome, ${name}!`;
 }
 
-module.exports = { greetEmployee };
+module.exports = { greetEmployee, members };
